@@ -222,7 +222,7 @@ function CookieManager(options = {}) {
   let style = document.createElement('style')
   style.innerHTML = Renderer.getStyle(options)
 
-  document.head.appendChild(style)
+  document.head.prepend(style)
 
   let save = consents => {
     storage.set(consents)
